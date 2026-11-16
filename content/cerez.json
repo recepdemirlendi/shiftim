@@ -1,7 +1,7 @@
 {
   "title": "Çerez Politikası",
-  "updated": "11 Ekim 2026",
-  "intro": "Bu politika, Shiftim web sitesinin ve mobil uygulamasının çerezleri ve benzeri cihaz depolama teknolojilerini nasıl kullandığını açıklar. Kısaca: reklam, analiz veya takip amaçlı çerez kullanmıyoruz.",
+  "updated": "16 Kasım 2026",
+  "intro": "Bu politika, Shiftim web sitesinin ve mobil uygulamasının çerezleri ve benzeri cihaz depolama teknolojilerini nasıl kullandığını açıklar. Kısaca: web sitesi çerez kullanmaz; mobil uygulamada, yönetici olmayan kullanıcılara reklam göstermek için Google AdMob kullanılır.",
   "sections": [
     {
       "heading": "1. Çerez nedir?",
@@ -19,7 +19,8 @@
     {
       "heading": "3. Mobil uygulama",
       "paragraphs": [
-        "Uygulama, yalnızca çalışabilmesi için zorunlu olan bilgileri cihazının yerel depolama alanında tutar. Bunlar üçüncü kişilerle paylaşılmaz ve seni başka uygulamalarda takip etmek için kullanılmaz:"
+        "Uygulama, yalnızca çalışabilmesi için zorunlu olan bilgileri cihazının yerel depolama alanında tutar. Bunlar üçüncü kişilerle paylaşılmaz ve seni başka uygulamalarda takip etmek için kullanılmaz:",
+        "Reklam: yönetici olmayan kullanıcılara reklam gösterilirken Google AdMob, cihazda reklam kimliği ve reklam tercihleriyle ilgili bilgileri kullanır ve saklar. Kişiselleştirilmiş reklam ve iPhone'da izleme yalnızca iznin varsa yapılır; izin vermezsen reklamlar kişiselleştirilmez."
       ],
       "bullets": [
         "Oturum bilgisi: her açılışta yeniden giriş yapmaman için (çıkış yapınca silinir).",
@@ -31,7 +32,7 @@
     {
       "heading": "4. Hukuki sebep",
       "paragraphs": [
-        "Kullanılan tüm depolama, hizmetin sunulması için zorunlu niteliktedir (KVKK m.5/2-c ve m.5/2-f). Bu nedenle ayrıca açık rıza istenmez. Zorunlu olmayan çerez kullanmaya başlarsak önce iznini isteriz ve bu politikayı güncelleriz."
+        "Uygulamanın çalışması için kullanılan depolama, hizmetin sunulması için zorunlu niteliktedir (KVKK m.5/2-c ve m.5/2-f). Reklam gösterimi meşru menfaate (m.5/2-f), reklamların kişiselleştirilmesi açık rızana (m.5/1) dayanır; bu izin uygulamada ayrıca sorulur ve Kişisel ayarlar'dan geri alınabilir."
       ]
     },
     {

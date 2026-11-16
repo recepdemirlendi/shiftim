@@ -9,7 +9,7 @@ const privacy = read('../mobile/src/lib/privacy.json');
 const docs = [
   { slug: 'gizlilik', short: 'Gizlilik', doc: privacy, desc: 'Hangi verilerin neden işlendiği, kimlerle paylaşıldığı ve hakların.' },
   { slug: 'kvkk', short: 'KVKK', doc: read('./content/kvkk.json'), desc: '6698 sayılı Kanun kapsamında aydınlatma metni ve başvuru yolu.' },
-  { slug: 'cerez', short: 'Çerezler', doc: read('./content/cerez.json'), desc: 'Reklam ve takip çerezi kullanmıyoruz; cihazda tutulanların listesi.' },
+  { slug: 'cerez', short: 'Çerezler', doc: read('./content/cerez.json'), desc: 'Web sitesi çerez kullanmaz; uygulamada cihazda tutulanlar ve reklam.' },
   { slug: 'kosullar', short: 'Koşullar', doc: read('../mobile/src/lib/terms.json'), desc: 'Uygulamanın kullanım kuralları, şikâyet ve engelleme.' },
   { slug: 'hesap-silme', short: 'Hesap silme', doc: read('./content/hesap-silme.json'), desc: 'Hesabını ve verilerini nasıl silersin, neler silinir.' },
 ];
@@ -278,7 +278,8 @@ const faq = [
   ['Çalışanlarım uygulamayı indirmek zorunda mı?', 'Hayır. Programı tek dokunuşla WhatsApp grubuna metin olarak ya da PDF olarak gönderebilirsin; uygulamayı kullanmayan da programı görür. Uygulamayı kullananlar ayrıca bildirim, takas ve izin özelliklerinden yararlanır.'],
   ['Yapay zekâ kararları benim yerime mi veriyor?', 'Hayır. Yapay zekâ yalnızca senin talimatlarınla taslak hazırlar; programı kontrol edip yayınlayan her zaman yöneticidir. Kalıcı talimatlarını (“hafta sonları dönüşümlü”) hatırlar ve her hafta uygular.'],
   ['Birden fazla şubem var, hepsini yönetebilir miyim?', 'Evet. Her şube ayrı ekip olarak tutulur; tek hesapla şubeler arasında geçiş yapabilirsin.'],
-  ['Verilerim nerede saklanıyor?', "Avrupa Birliği'nde (Frankfurt) saklanır. Reklam ya da takip için kullanılmaz, satılmaz. Ayrıntılar Gizlilik Politikası ve KVKK Aydınlatma Metni'nde."],
+  ['Verilerim nerede saklanıyor?', "Avrupa Birliği'nde (Frankfurt) saklanır ve satılmaz. Vardiyaların, mesajların ve ücretin reklam için paylaşılmaz. Ayrıntılar Gizlilik Politikası ve KVKK Aydınlatma Metni'nde."],
+  ['Uygulamada reklam var mı?', "Shiftim ücretsiz kalabilsin diye çalışanlara uygulamada reklam gösterilir. Yöneticiler ve web paneli reklamsızdır. Reklamların kişiselleştirilmesi yalnızca iznin varsa yapılır."],
   ['Hesabımı silebilir miyim?', 'Evet, uygulamada Ekip → Hesabımı sil ile istediğin an; hesabın ve sana ait kayıtlar kalıcı olarak silinir.'],
 ];
 const apple = '<svg class="store" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.6zM14.1 5.6c.6-.8 1.1-1.8 1-2.9-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2-.5 2.7-1.3z"/></svg>';
@@ -300,7 +301,7 @@ writeFileSync(new URL('./index.html', import.meta.url), page({
 <a class="btn dark" href="${appStore}" target="_blank" rel="noopener">${apple}<span><small>İndir</small>App Store</span></a>
 <span class="btn ghost">${play}<span><small>Yakında</small>Google Play</span></span>
 </div>
-<div class="hero-note">${svg('shield')}Verilerin AB'de saklanır · reklam ve takip yok · KVKK uyumlu</div>
+<div class="hero-note">${svg('shield')}Verilerin AB'de saklanır · satılmaz · KVKK uyumlu</div>
 </div>
 <div class="phone-wrap" aria-hidden="true">
 <div class="float-chip a">${svg('ai')} Program 8 sn'de hazır</div>
@@ -333,7 +334,7 @@ writeFileSync(new URL('./index.html', import.meta.url), page({
 
 <section class="block" style="padding-top:0">
 <div class="trust">
-<div><h2>Verilerin güvende</h2><p>Ekibinin bilgileri yalnızca vardiya işlerin için kullanılır. Reklam yok, takip yok, satış yok.</p>
+<div><h2>Verilerin güvende</h2><p>Ekibinin bilgileri yalnızca vardiya işlerin için kullanılır. Vardiyalar, mesajlar ve ücretler reklam için paylaşılmaz ve satılmaz.</p>
 <div class="docs">${docs.map((d) => `<a href="${d.slug}.html">${esc(d.doc.title)}</a>`).join('')}</div></div>
 <ul>
 <li>${svg('globe')}<span><b>AB'de saklanır</b><span>Veriler Frankfurt veri merkezinde tutulur ve şifreli bağlantıyla iletilir.</span></span></li>
