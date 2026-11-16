@@ -26,7 +26,8 @@
         "Özel nitelikli kişisel veri (sağlık): yüklenmesi hâlinde sağlık raporu.",
         "Şikâyet ve engel kayıtları: şikâyet edilen içerik, sebep, tarih ve engellenen kişiler.",
         "Reklam verileri (yalnızca yönetici olmayan kullanıcılarda): cihazın reklam kimliği (izin verdiysen), IP adresi, cihaz ve uygulama bilgileri, reklam etkileşimleri."
-      ]
+      ],
+      "paragraphs": []
     },
     {
       "heading": "3. Kişisel verilerin işlenme amaçları",
@@ -42,7 +43,8 @@
         "Uygunsuz içerik şikâyetlerinin incelenmesi ve kullanım koşullarının uygulanması.",
         "Belgelerin geçerlilik tarihlerinin takibi ve hatırlatılması.",
         "Uygulamanın ücretsiz sunulabilmesi için reklam göstermek; açık rızan varsa reklamları kişiselleştirmek."
-      ]
+      ],
+      "paragraphs": []
     },
     {
       "heading": "4. Kişisel verilerin aktarıldığı kişiler ve aktarım amacı",
@@ -56,14 +58,15 @@
         "Yurt dışına aktarım, hizmetin sunulması için gerekli olduğu ölçüde ve KVKK m.9'da öngörülen güvencelerle (hizmet sağlayıcılarla yapılan sözleşmeler; yapay zekâ özelliklerinde ve kişiselleştirilmiş reklamda açık rıza) yapılır.",
         "Kanunen yetkili kamu kurum ve kuruluşları — hukuki yükümlülükler kapsamında.",
         "İş başvurusu yaptığında profilin ve başvurun yalnızca başvurduğun işletmeye aktarılır; telefon numaran yalnızca seni kabul eden işletmeye gösterilir."
-      ]
+      ],
+      "paragraphs": []
     },
     {
       "heading": "5. Toplama yöntemi ve hukuki sebep",
       "paragraphs": [
         "Kişisel verilerin; uygulamaya kayıt olurken, Google veya Apple ile giriş yaparken ve uygulamayı kullanırken (talep oluşturma, mesaj gönderme, giriş-çıkış yapma vb.) elektronik ortamda, otomatik ve kısmen otomatik yollarla toplanır.",
         "Hukuki sebepler: KVKK m.5/2-c (bir sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması), m.5/2-ç (veri sorumlusunun hukuki yükümlülüğünü yerine getirmesi), m.5/2-e (bir hakkın tesisi, kullanılması veya korunması) ve m.5/2-f (ilgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla veri sorumlusunun meşru menfaati). Konum ve kamera, cihazında verdiğin izinle ve yalnızca işlemi başlattığında kullanılır; yapay zekâ özellikleri için m.5/1 ve m.9 kapsamında açık rıza; sağlık raporu için KVKK m.6'daki şartlar (iş sağlığı ve güvenliği ile mevzuattan doğan yükümlülükler).",
-        "Reklam gösterimi meşru menfaate (KVKK m.5/2-f), reklamların kişiselleştirilmesi ve bunun için yurt dışına aktarım açık rızana (KVKK m.5/1, m.9) dayanır. Açık rızanı uygulamada Kişisel ayarlar › Kişiselleştirilmiş reklam bölümünden istediğin zaman geri alabilirsin."
+        "Reklam gösterimi meşru menfaate (KVKK m.5/2-f), reklamların kişiselleştirilmesi ve bunun için yurt dışına aktarım açık rızana (KVKK m.5/1, m.9) dayanır. Açık rızanı Android'de uygulamanın Kişisel ayarlar › Kişiselleştirilmiş reklam bölümünden, iPhone'da Ayarlar › Gizlilik ve Güvenlik › İzleme bölümünden istediğin zaman geri alabilirsin."
       ]
     },
     {
@@ -78,7 +81,8 @@
         "Düzeltme ve silme işlemlerinin aktarıldığı üçüncü kişilere bildirilmesini isteme,",
         "Münhasıran otomatik sistemlerle analiz edilmesi sonucu aleyhine bir sonuç ortaya çıkmasına itiraz etme,",
         "Kanuna aykırı işlenmesi sebebiyle zarara uğraman hâlinde zararın giderilmesini talep etme."
-      ]
+      ],
+      "paragraphs": []
     },
     {
       "heading": "7. Başvuru yolu",

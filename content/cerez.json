@@ -32,7 +32,7 @@
     {
       "heading": "4. Hukuki sebep",
       "paragraphs": [
-        "Uygulamanın çalışması için kullanılan depolama, hizmetin sunulması için zorunlu niteliktedir (KVKK m.5/2-c ve m.5/2-f). Reklam gösterimi meşru menfaate (m.5/2-f), reklamların kişiselleştirilmesi açık rızana (m.5/1) dayanır; bu izin uygulamada ayrıca sorulur ve Kişisel ayarlar'dan geri alınabilir."
+        "Uygulamanın çalışması için kullanılan depolama, hizmetin sunulması için zorunlu niteliktedir (KVKK m.5/2-c ve m.5/2-f). Reklam gösterimi meşru menfaate (m.5/2-f), reklamların kişiselleştirilmesi açık rızana (m.5/1) dayanır; bu izin Android'de uygulamada, iPhone'da Apple'ın izleme izni penceresiyle sorulur ve istendiğinde geri alınabilir."
       ]
     },
     {
@@ -41,7 +41,8 @@
         "Uygulamadan çıkış yaptığında oturum bilgisi silinir; uygulamayı kaldırdığında cihazdaki tüm Shiftim verileri silinir.",
         "Bildirim izni verirsen cihazının bildirim anahtarı sunucumuzda saklanır; bildirimleri telefonunun ayarlarından istediğin zaman kapatabilirsin.",
         "Tarayıcını çerezleri engelleyecek şekilde ayarlayabilirsin; bu site çerez kullanmadığı için deneyimin etkilenmez."
-      ]
+      ],
+      "paragraphs": []
     },
     {
       "heading": "6. İletişim",
